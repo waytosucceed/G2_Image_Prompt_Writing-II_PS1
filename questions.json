@@ -1,0 +1,64 @@
+{
+  "heading": "G2_Image prompt writing-II(MCQs)",
+  "topics": [
+    {
+      "heading": "Image prompt writing-II",
+      "questions": [
+ 
+  
+  {
+    "questionNo": 1,
+    "question": "What are easels used for?",
+    "options": [
+      { "text": "To sit on" },
+      { "text": "To hold a canvas or board for painting" },
+      { "text": "To carry books" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "What does “creative” mean?",
+    "options": [
+      { "text": "Copying others" },
+      { "text": "Having new and original ideas" },
+      { "text": "Being lazy" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "What does the proverb “Learn to walk before you run” teach us?",
+    "options": [
+      { "text": "Start with easy things before difficult ones" },
+      { "text": "Run fast every day" },
+      { "text": "Never try new things" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Which situation best fits “Learn to walk before you run”?",
+    "options": [
+      { "text": "Solving hard problems first" },
+      { "text": "Giving up quickly" },
+      { "text": "Learning simple steps before doing something hard" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Which example shows “Least said, soonest mended”?",
+    "options": [
+      { "text": "Two friends keep arguing loudly" },
+      { "text": "Two friends stop arguing and fix the problem quietly" },
+      { "text": "One friend ignores the other" }
+    ],
+    "answer": 1
+  }
+
+]
+
+    }
+  ]
+}
